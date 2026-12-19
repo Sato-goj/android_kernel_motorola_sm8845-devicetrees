@@ -84,6 +84,14 @@
 			linux,can-disable;
 		};
 	};
+
+	/* ST54 eSE: same node as qcom/eSE/alor-ese.dts, with vantage's reset GPIO */
+	st54spi_gpio {
+		status = "ok";
+		compatible = "st,st54spi_gpio";
+		/* gpio used as SE_nRESET */
+		gpio-power_nreset = <&tlmm 84 0x00>;
+	};
 };
 
 &wcd_usbss {
